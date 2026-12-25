@@ -77,3 +77,9 @@ def check_input(text: str) -> Verdict:
 def refusal(lang: str = "en") -> str:
     return REFUSAL.get(lang, REFUSAL["en"])
 
+def check_output(text: str) -> Verdict:
+    """Prevent sensitive personal data from leaking in model responses."""
+    for name, pattern in PII.items():
+        if pattern.search(text):
+            return Verdict(False, f"output contains sensitive data ({name})")
+    return Verdict(True)
