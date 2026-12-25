@@ -1,0 +1,4 @@
+spec:
+  additionalScrapeConfigs:
+    name: llm-gateway-scrape
+    key: llm-gateway.yaml

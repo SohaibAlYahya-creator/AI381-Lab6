@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+models/
+artifacts/*
+!artifacts/.gitkeep
+reports/
+mlflow.db
+mlruns/
+mlartifacts/
+infra/.terraform/
+infra/*.tfstate*
+infra/backend.hcl
+infra/terraform.tfvars
+infra/tfplan
+llm/.env
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Credentials and keys
+*.pem
+*.key
